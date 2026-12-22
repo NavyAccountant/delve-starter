@@ -4,7 +4,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=42&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=ROGUELIKE+DEVELOPMENT%3BPROCEDURAL+DUNGEONS" width="100%" alt="Roguelike development · Procedural dungeons" /></p>
 
 <p align="center">
-<a href="https://gitapp.shop/app/delve-starter"><img src="https://img.shields.io/badge/Download-Delve%20Starter-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Delve Starter" /></a>
+<a href="https://gitapp.lol/app/delve-starter"><img src="https://img.shields.io/badge/Download-Delve%20Starter-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Delve Starter" /></a>
 <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password 123" /></a>
 </p>
 
@@ -20,7 +20,7 @@ The kit centers on generating dungeons procedurally for use in a roguelike game 
 
 ## Package
 
-Find the package on the [Delve Starter download page](https://gitapp.shop/app/delve-starter).
+Find the package on the [Delve Starter download page](https://gitapp.lol/app/delve-starter).
 
 ### Archive password
 
@@ -29,6 +29,6 @@ Find the package on the [Delve Starter download page](https://gitapp.shop/app/de
 ```
 
 <p align="center">
-<a href="https://gitapp.shop/app/delve-starter"><img src="https://img.shields.io/badge/Download-Delve%20Starter-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Delve Starter" /></a>
+<a href="https://gitapp.lol/app/delve-starter"><img src="https://img.shields.io/badge/Download-Delve%20Starter-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Delve Starter" /></a>
 <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password 123" /></a>
 </p>
